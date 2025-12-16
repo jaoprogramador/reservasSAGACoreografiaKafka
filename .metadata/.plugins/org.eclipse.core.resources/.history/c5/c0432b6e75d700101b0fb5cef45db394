@@ -1,0 +1,36 @@
+package com.jao.config;
+
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.kafka.config.ConcurrentKafkaListenerContainerFactory;
+import org.springframework.kafka.core.ConsumerFactory;
+import org.springframework.kafka.support.converter.JsonMessageConverter;
+import org.springframework.kafka.support.converter.RecordMessageConverter;
+
+@Configuration
+public class KafkaConsumerConfig {
+
+    @Bean
+    public RecordMessageConverter jsonMessageConverter() {
+        return new JsonMessageConverter();
+    }
+
+    // 🔑 Definimos el Bean que Spring usará para el listener
+    // Usamos <String, String> ya que es el tipo de deserializador en el YAML
+    @Bean
+    public ConcurrentKafkaListenerContainerFactory<String, String> kafkaListenerContainerFactory(
+            ConsumerFactory<String, String> consumerFactory, // Spring Boot inyecta esto
+            RecordMessageConverter jsonMessageConverter) { 
+
+        ConcurrentKafkaListenerContainerFactory<String, String> factory =
+                new ConcurrentKafkaListenerContainerFactory<>();
+        
+        factory.setConsumerFactory(consumerFactory);
+        
+        // El método DEBE existir en la versión 3.x de Spring Kafka
+        factory.setMessageConverter(jsonMessageConverter); 
+        
+        return factory;
+    }
+}

@@ -1,0 +1,5 @@
+package com.jao.config;
+
+public class KafkaConsumerConfig {
+
+}

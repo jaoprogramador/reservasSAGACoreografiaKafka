@@ -1,0 +1,5 @@
+package com.jao.listener;
+
+public class SeatReserveEventConsumer {
+
+}

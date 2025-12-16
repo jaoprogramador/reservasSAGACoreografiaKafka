@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.jao.events.ReservaCreatedEvent&apos; to &apos;ReservaCreadaEvent&apos;&#x0D;&#x0A;- Original project: &apos;Sky-reservas-commons&apos;&#x0D;&#x0A;- Original element: &apos;com.jao.events.ReservaCreatedEvent&apos;&#x0D;&#x0A;- Renamed element: &apos;com.jao.events.ReservaCreadaEvent&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;ReservaCreatedEvent&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.jao.events{ReservaCreatedEvent.java[ReservaCreatedEvent" matchStrategy="1" name="ReservaCreadaEvent" qualified="false" references="true" similarDeclarations="false" stamp="1763976223687" textual="false" version="1.0"/>
+</session>

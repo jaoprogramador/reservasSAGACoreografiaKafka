@@ -1,0 +1,36 @@
+package com.jao.config;
+
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.kafka.config.ConcurrentKafkaListenerContainerFactory;
+import org.springframework.kafka.support.converter.JsonMessageConverter;
+import org.springframework.kafka.support.converter.RecordMessageConverter;
+import jakarta.annotation.PostConstruct; // Usar si estás en Spring Boot 3.x
+
+@Configuration
+public class KafkaConsumerConfig {
+
+    // 🔑 Inyectar el factory que Spring crea por defecto
+    @Autowired
+    private ConcurrentKafkaListenerContainerFactory<?, ?> kafkaListenerContainerFactory; 
+
+    // 2. Define el conversor de JSON
+    // Lo definimos como bean para que esté disponible
+    @Bean
+    public RecordMessageConverter jsonMessageConverter() {
+        return new JsonMessageConverter();
+    }
+    
+    // 🔑 Usar @PostConstruct para configurar el factory después de que se ha creado
+    @PostConstruct
+    public void configureListenerFactory() {
+        // Obtenemos el conversor (creado arriba)
+        RecordMessageConverter jsonConverter = jsonMessageConverter();
+        
+        // 🔑 Modificamos el factory inyectado directamente
+        // ESTO DEBERÍA RESOLVER EL ERROR DE COMPILACIÓN
+        kafkaListenerContainerFactory.setMessageConverter(jsonConverter);
+    }
+}

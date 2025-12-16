@@ -1,0 +1,351 @@
+2025-12-07T10:08:34.190+01:00  INFO 12136 --- [Reserva-MS] [main] com.jao.ReservaMsApplication             : Starting ReservaMsApplication using Java 23.0.2 with PID 12136 (C:\Users\user\Documents\Juan PC guillermo SpringAngularAWS\WORKSPACES\workspaceSAGASki\Reserva-MS\target\classes started by user in C:\Users\user\Documents\Juan PC guillermo SpringAngularAWS\WORKSPACES\workspaceSAGASki\Reserva-MS)
+2025-12-07T10:08:34.221+01:00 DEBUG 12136 --- [Reserva-MS] [main] com.jao.ReservaMsApplication             : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-12-07T10:08:34.234+01:00  INFO 12136 --- [Reserva-MS] [main] com.jao.ReservaMsApplication             : No active profile set, falling back to 1 default profile: "default"
+2025-12-07T10:08:37.130+01:00  INFO 12136 --- [Reserva-MS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-07T10:08:37.311+01:00  INFO 12136 --- [Reserva-MS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 146 ms. Found 1 JPA repository interface.
+2025-12-07T10:08:39.145+01:00  INFO 12136 --- [Reserva-MS] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9191 (http)
+2025-12-07T10:08:39.186+01:00  INFO 12136 --- [Reserva-MS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-07T10:08:39.188+01:00  INFO 12136 --- [Reserva-MS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-12-07T10:08:39.356+01:00  INFO 12136 --- [Reserva-MS] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-07T10:08:39.357+01:00  INFO 12136 --- [Reserva-MS] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4811 ms
+2025-12-07T10:08:39.992+01:00  INFO 12136 --- [Reserva-MS] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-07T10:08:40.203+01:00  INFO 12136 --- [Reserva-MS] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-12-07T10:08:40.365+01:00  INFO 12136 --- [Reserva-MS] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-07T10:08:41.383+01:00  INFO 12136 --- [Reserva-MS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-07T10:08:41.494+01:00  INFO 12136 --- [Reserva-MS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-07T10:08:42.259+01:00  INFO 12136 --- [Reserva-MS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@669c2b07
+2025-12-07T10:08:42.265+01:00  INFO 12136 --- [Reserva-MS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-07T10:08:42.428+01:00  WARN 12136 --- [Reserva-MS] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-07T10:08:42.481+01:00  INFO 12136 --- [Reserva-MS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-07T10:08:44.399+01:00  INFO 12136 --- [Reserva-MS] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-07T10:08:44.855+01:00  INFO 12136 --- [Reserva-MS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-07T10:08:46.413+01:00  WARN 12136 --- [Reserva-MS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-07T10:08:46.599+01:00  INFO 12136 --- [Reserva-MS] [main] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-07T10:08:50.248+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:08:50.356+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:08:50.466+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:08:50.684+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:08:51.225+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:08:52.101+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:08:53.084+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:08:54.171+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:08:55.257+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:08:56.237+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:08:57.221+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:08:58.314+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:08:59.297+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:00.391+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:01.371+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:02.469+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:03.558+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:04.539+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:05.630+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:06.722+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:07.712+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:08.807+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:09.896+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:10.993+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:12.075+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:13.164+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:14.258+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:15.356+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:16.464+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:17.545+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:18.643+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:19.732+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:20.229+01:00 ERROR 12136 --- [Reserva-MS] [main] o.springframework.kafka.core.KafkaAdmin  : Could not configure topics
+
+java.util.concurrent.TimeoutException: null
+	at java.base/java.util.concurrent.CompletableFuture.timedGet(CompletableFuture.java:2004) ~[na:na]
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2139) ~[na:na]
+	at org.apache.kafka.common.internals.KafkaFutureImpl.get(KafkaFutureImpl.java:183) ~[kafka-clients-3.9.1.jar:na]
+	at org.springframework.kafka.core.KafkaAdmin.updateClusterId(KafkaAdmin.java:305) ~[spring-kafka-3.3.10.jar:3.3.10]
+	at org.springframework.kafka.core.KafkaAdmin.initialize(KafkaAdmin.java:276) ~[spring-kafka-3.3.10.jar:3.3.10]
+	at org.springframework.kafka.core.KafkaAdmin.afterSingletonsInstantiated(KafkaAdmin.java:246) ~[spring-kafka-3.3.10.jar:3.3.10]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1156) ~[spring-beans-6.2.12.jar:6.2.12]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:990) ~[spring-context-6.2.12.jar:6.2.12]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627) ~[spring-context-6.2.12.jar:6.2.12]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.5.7.jar:3.5.7]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752) ~[spring-boot-3.5.7.jar:3.5.7]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.5.7.jar:3.5.7]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.7.jar:3.5.7]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.7.jar:3.5.7]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.7.jar:3.5.7]
+	at com.jao.ReservaMsApplication.main(ReservaMsApplication.java:10) ~[classes/:na]
+
+2025-12-07T10:09:20.576+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:21.671+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:22.543+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:23.636+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:24.512+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:25.486+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:26.361+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:27.450+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:28.544+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:29.635+01:00  WARN 12136 --- [Reserva-MS] [kafka-admin-client-thread | Reserva-MS-admin-0] org.apache.kafka.clients.NetworkClient   : [AdminClient clientId=Reserva-MS-admin-0] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:30.501+01:00  INFO 12136 --- [Reserva-MS] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9191 (http) with context path '/'
+2025-12-07T10:09:31.257+01:00  INFO 12136 --- [Reserva-MS] [main] com.jao.ReservaMsApplication             : Started ReservaMsApplication in 58.524 seconds (process running for 59.45)
+2025-12-07T10:09:32.512+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:32.514+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:32.628+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:32.628+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:32.743+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:32.744+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:32.977+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:32.977+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:33.443+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:33.444+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:34.360+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:34.361+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:35.363+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:35.364+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:36.378+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:36.378+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:37.383+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:37.384+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:38.330+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:38.330+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:39.323+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:39.326+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:40.363+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:40.363+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:41.313+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:41.313+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:42.285+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:42.285+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:43.130+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Connection to node -1 (localhost/127.0.0.1:9092) could not be established. Node may not be available.
+2025-12-07T10:09:43.130+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:44.218+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:45.238+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:46.146+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:47.164+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:48.171+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:49.178+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:50.185+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:51.195+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:52.096+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:53.040+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:54.067+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:55.090+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:56.001+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:57.011+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:58.023+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] Bootstrap broker localhost:9092 (id: -1 rack: null) disconnected
+2025-12-07T10:09:59.540+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] The metadata response from the cluster reported a recoverable issue with correlation id 18 : {bus-asiento-events=LEADER_NOT_AVAILABLE}
+2025-12-07T10:09:59.794+01:00  WARN 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-sky-reserva-group-1, groupId=sky-reserva-group] The metadata response from the cluster reported a recoverable issue with correlation id 23 : {bus-asiento-events=LEADER_NOT_AVAILABLE}
+2025-12-07T10:10:45.435+01:00  INFO 12136 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : sky-reserva-group: partitions assigned: [bus-asiento-events-0, bus-asiento-events-1, bus-asiento-events-2]
+2025-12-07T10:10:49.944+01:00  INFO 12136 --- [Reserva-MS] [http-nio-9191-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-07T10:10:49.946+01:00  INFO 12136 --- [Reserva-MS] [http-nio-9191-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-07T10:10:49.961+01:00  INFO 12136 --- [Reserva-MS] [http-nio-9191-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 15 ms
+2025-12-07T10:10:51.228+01:00  INFO 12136 --- [Reserva-MS] [http-nio-9191-exec-2] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 628 ms
+2025-12-07T10:13:12.549+01:00  INFO 12136 --- [Reserva-MS] [http-nio-9191-exec-4] com.jao.service.ReservaService           : Reserva asiento para el usuario 45816823B para el null
+2025-12-07T10:13:13.454+01:00  INFO 12136 --- [Reserva-MS] [http-nio-9191-exec-4] com.jao.messaging.ReservaEventProducer   : Publicando reserva event con reservaCodigo : 7840bd99
+2025-12-07T10:13:13.638+01:00 ERROR 12136 --- [Reserva-MS] [http-nio-9191-exec-4] com.jao.messaging.ReservaEventProducer   : Error mientras publicamos la reserva event para el reservaCodigo : 7840bd99
+
+org.apache.kafka.common.errors.SerializationException: Can't convert value of class com.jao.events.ReservaCreadaEvent to class org.apache.kafka.common.serialization.StringSerializer specified in value.serializer
+	at org.apache.kafka.clients.producer.KafkaProducer.doSend(KafkaProducer.java:1049) ~[kafka-clients-3.9.1.jar:na]
+	at org.apache.kafka.clients.producer.KafkaProducer.send(KafkaProducer.java:993) ~[kafka-clients-3.9.1.jar:na]
+	at org.springframework.kafka.core.DefaultKafkaProducerFactory$CloseSafeProducer.send(DefaultKafkaProducerFactory.java:1103) ~[spring-kafka-3.3.10.jar:3.3.10]
+	at org.springframework.kafka.core.KafkaTemplate.doSend(KafkaTemplate.java:852) ~[spring-kafka-3.3.10.jar:3.3.10]
+	at org.springframework.kafka.core.KafkaTemplate.observeSend(KafkaTemplate.java:820) ~[spring-kafka-3.3.10.jar:3.3.10]
+	at org.springframework.kafka.core.KafkaTemplate.send(KafkaTemplate.java:603) ~[spring-kafka-3.3.10.jar:3.3.10]
+	at com.jao.messaging.ReservaEventProducer.publishReservaEvents(ReservaEventProducer.java:23) ~[classes/:na]
+	at com.jao.service.ReservaService.reservarAsientos(ReservaService.java:50) ~[classes/:na]
+	at com.jao.controller.ReservaController.reservarAsiento(ReservaController.java:25) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.48.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.48.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at java.base/java.lang.Thread.run(Thread.java:1575) ~[na:na]
+Caused by: java.lang.ClassCastException: class com.jao.events.ReservaCreadaEvent cannot be cast to class java.lang.String (com.jao.events.ReservaCreadaEvent is in unnamed module of loader 'app'; java.lang.String is in module java.base of loader 'bootstrap')
+	at org.apache.kafka.common.serialization.StringSerializer.serialize(StringSerializer.java:31) ~[kafka-clients-3.9.1.jar:na]
+	at org.apache.kafka.common.serialization.Serializer.serialize(Serializer.java:62) ~[kafka-clients-3.9.1.jar:na]
+	at org.apache.kafka.clients.producer.KafkaProducer.doSend(KafkaProducer.java:1046) ~[kafka-clients-3.9.1.jar:na]
+	... 56 common frames omitted
+
+2025-12-07T10:13:13.645+01:00  INFO 12136 --- [Reserva-MS] [http-nio-9191-exec-4] com.jao.service.ReservaService           : Asiento confirmado con la reserva 7840bd99
+2025-12-07T10:31:20.530+01:00  INFO 10044 --- [Reserva-MS] [main] com.jao.ReservaMsApplicationTests        : Starting ReservaMsApplicationTests using Java 23.0.2 with PID 10044 (started by user in C:\Users\user\Documents\Juan PC guillermo SpringAngularAWS\WORKSPACES\workspaceSAGASki\Reserva-MS)
+2025-12-07T10:31:20.533+01:00 DEBUG 10044 --- [Reserva-MS] [main] com.jao.ReservaMsApplicationTests        : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-12-07T10:31:20.536+01:00  INFO 10044 --- [Reserva-MS] [main] com.jao.ReservaMsApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-12-07T10:31:22.674+01:00  INFO 10044 --- [Reserva-MS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-07T10:31:22.791+01:00  INFO 10044 --- [Reserva-MS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 97 ms. Found 1 JPA repository interface.
+2025-12-07T10:31:24.207+01:00  INFO 10044 --- [Reserva-MS] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-07T10:31:24.380+01:00  INFO 10044 --- [Reserva-MS] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-12-07T10:31:24.491+01:00  INFO 10044 --- [Reserva-MS] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-07T10:31:25.144+01:00  INFO 10044 --- [Reserva-MS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-07T10:31:25.210+01:00  INFO 10044 --- [Reserva-MS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-07T10:31:25.610+01:00  INFO 10044 --- [Reserva-MS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6dbb3d7d
+2025-12-07T10:31:25.614+01:00  INFO 10044 --- [Reserva-MS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-07T10:31:25.738+01:00  WARN 10044 --- [Reserva-MS] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-07T10:31:25.787+01:00  INFO 10044 --- [Reserva-MS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-07T10:31:27.702+01:00  INFO 10044 --- [Reserva-MS] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-07T10:31:27.915+01:00  INFO 10044 --- [Reserva-MS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-07T10:31:29.690+01:00  WARN 10044 --- [Reserva-MS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-07T10:31:29.839+01:00  INFO 10044 --- [Reserva-MS] [main] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-07T10:31:35.321+01:00  INFO 10044 --- [Reserva-MS] [main] com.jao.ReservaMsApplicationTests        : Started ReservaMsApplicationTests in 15.66 seconds (process running for 18.746)
+2025-12-07T10:31:38.649+01:00  INFO 10044 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : sky-reserva-group: Consumer stopped
+2025-12-07T10:31:38.654+01:00  INFO 10044 --- [Reserva-MS] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-07T10:31:38.656+01:00  INFO 10044 --- [Reserva-MS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-12-07T10:31:38.671+01:00  INFO 10044 --- [Reserva-MS] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-12-07T10:49:16.051+01:00  INFO 19764 --- [Reserva-MS] [main] com.jao.ReservaMsApplication             : Starting ReservaMsApplication using Java 23.0.2 with PID 19764 (C:\Users\user\Documents\Juan PC guillermo SpringAngularAWS\WORKSPACES\workspaceSAGASki\Reserva-MS\target\classes started by user in C:\Users\user\Documents\Juan PC guillermo SpringAngularAWS\WORKSPACES\workspaceSAGASki\Reserva-MS)
+2025-12-07T10:49:16.058+01:00 DEBUG 19764 --- [Reserva-MS] [main] com.jao.ReservaMsApplication             : Running with Spring Boot v3.5.7, Spring v6.2.12
+2025-12-07T10:49:16.061+01:00  INFO 19764 --- [Reserva-MS] [main] com.jao.ReservaMsApplication             : No active profile set, falling back to 1 default profile: "default"
+2025-12-07T10:49:19.263+01:00  INFO 19764 --- [Reserva-MS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-07T10:49:19.463+01:00  INFO 19764 --- [Reserva-MS] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 169 ms. Found 1 JPA repository interface.
+2025-12-07T10:49:21.887+01:00  INFO 19764 --- [Reserva-MS] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9191 (http)
+2025-12-07T10:49:21.948+01:00  INFO 19764 --- [Reserva-MS] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-07T10:49:21.950+01:00  INFO 19764 --- [Reserva-MS] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2025-12-07T10:49:22.256+01:00  INFO 19764 --- [Reserva-MS] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-07T10:49:22.257+01:00  INFO 19764 --- [Reserva-MS] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5854 ms
+2025-12-07T10:49:23.202+01:00  INFO 19764 --- [Reserva-MS] [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-07T10:49:23.429+01:00  INFO 19764 --- [Reserva-MS] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2025-12-07T10:49:23.619+01:00  INFO 19764 --- [Reserva-MS] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-12-07T10:49:24.767+01:00  INFO 19764 --- [Reserva-MS] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-07T10:49:24.887+01:00  INFO 19764 --- [Reserva-MS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-12-07T10:49:25.554+01:00  INFO 19764 --- [Reserva-MS] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1de12397
+2025-12-07T10:49:25.558+01:00  INFO 19764 --- [Reserva-MS] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-12-07T10:49:25.724+01:00  WARN 19764 --- [Reserva-MS] [main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-07T10:49:25.788+01:00  INFO 19764 --- [Reserva-MS] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-07T10:49:27.737+01:00  INFO 19764 --- [Reserva-MS] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-07T10:49:27.960+01:00  INFO 19764 --- [Reserva-MS] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-07T10:49:29.153+01:00  WARN 19764 --- [Reserva-MS] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-07T10:49:29.263+01:00  INFO 19764 --- [Reserva-MS] [main] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-12-07T10:49:33.176+01:00  INFO 19764 --- [Reserva-MS] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9191 (http) with context path '/'
+2025-12-07T10:49:33.407+01:00  INFO 19764 --- [Reserva-MS] [main] com.jao.ReservaMsApplication             : Started ReservaMsApplication in 19.489 seconds (process running for 20.637)
+2025-12-07T10:49:36.487+01:00  INFO 19764 --- [Reserva-MS] [org.springframework.kafka.KafkaListenerEndpointContainer#0-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : sky-reserva-group: partitions assigned: [bus-asiento-events-0, bus-asiento-events-1, bus-asiento-events-2]
+2025-12-07T10:51:00.495+01:00  INFO 19764 --- [Reserva-MS] [http-nio-9191-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-07T10:51:00.496+01:00  INFO 19764 --- [Reserva-MS] [http-nio-9191-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-07T10:51:00.500+01:00  INFO 19764 --- [Reserva-MS] [http-nio-9191-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2025-12-07T10:51:00.828+01:00  INFO 19764 --- [Reserva-MS] [http-nio-9191-exec-1] com.jao.service.ReservaService           : Reserva asiento para el usuario 43316823C para el null
+2025-12-07T10:51:01.285+01:00  INFO 19764 --- [Reserva-MS] [http-nio-9191-exec-1] com.jao.messaging.ReservaEventProducer   : Publicando reserva event con reservaCodigo : 9b253b5d
+2025-12-07T10:51:01.453+01:00 ERROR 19764 --- [Reserva-MS] [http-nio-9191-exec-1] com.jao.messaging.ReservaEventProducer   : Error mientras publicamos la reserva event para el reservaCodigo : 9b253b5d
+
+org.apache.kafka.common.errors.SerializationException: Can't convert value of class com.jao.events.ReservaCreadaEvent to class org.apache.kafka.common.serialization.StringSerializer specified in value.serializer
+	at org.apache.kafka.clients.producer.KafkaProducer.doSend(KafkaProducer.java:1049) ~[kafka-clients-3.9.1.jar:na]
+	at org.apache.kafka.clients.producer.KafkaProducer.send(KafkaProducer.java:993) ~[kafka-clients-3.9.1.jar:na]
+	at org.springframework.kafka.core.DefaultKafkaProducerFactory$CloseSafeProducer.send(DefaultKafkaProducerFactory.java:1103) ~[spring-kafka-3.3.10.jar:3.3.10]
+	at org.springframework.kafka.core.KafkaTemplate.doSend(KafkaTemplate.java:852) ~[spring-kafka-3.3.10.jar:3.3.10]
+	at org.springframework.kafka.core.KafkaTemplate.observeSend(KafkaTemplate.java:820) ~[spring-kafka-3.3.10.jar:3.3.10]
+	at org.springframework.kafka.core.KafkaTemplate.send(KafkaTemplate.java:603) ~[spring-kafka-3.3.10.jar:3.3.10]
+	at com.jao.messaging.ReservaEventProducer.publishReservaEvents(ReservaEventProducer.java:23) ~[classes/:na]
+	at com.jao.service.ReservaService.reservarAsientos(ReservaService.java:50) ~[classes/:na]
+	at com.jao.controller.ReservaController.reservarAsiento(ReservaController.java:25) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.48.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.12.jar:6.2.12]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.48.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:193) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.12.jar:6.2.12]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:162) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:138) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:342) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:399) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1774) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.48.jar:10.1.48]
+	at java.base/java.lang.Thread.run(Thread.java:1575) ~[na:na]
+Caused by: java.lang.ClassCastException: class com.jao.events.ReservaCreadaEvent cannot be cast to class java.lang.String (com.jao.events.ReservaCreadaEvent is in unnamed module of loader 'app'; java.lang.String is in module java.base of loader 'bootstrap')
+	at org.apache.kafka.common.serialization.StringSerializer.serialize(StringSerializer.java:31) ~[kafka-clients-3.9.1.jar:na]
+	at org.apache.kafka.common.serialization.Serializer.serialize(Serializer.java:62) ~[kafka-clients-3.9.1.jar:na]
+	at org.apache.kafka.clients.producer.KafkaProducer.doSend(KafkaProducer.java:1046) ~[kafka-clients-3.9.1.jar:na]
+	... 56 common frames omitted
+
+2025-12-07T10:51:01.465+01:00  INFO 19764 --- [Reserva-MS] [http-nio-9191-exec-1] com.jao.service.ReservaService           : Asiento confirmado con la reserva 9b253b5d
+2025-12-07T12:31:55.282+01:00  WARN 19764 --- [Reserva-MS] [HikariPool-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h17m59s273ms431µs700ns).

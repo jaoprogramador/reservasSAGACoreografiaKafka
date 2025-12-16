@@ -1,0 +1,39 @@
+package com.jao.config;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.kafka.config.ConcurrentKafkaListenerContainerFactory;
+import org.springframework.kafka.core.ConsumerFactory;
+import org.springframework.kafka.support.converter.JsonMessageConverter;
+import org.springframework.kafka.support.converter.RecordMessageConverter;
+
+@Configuration
+public class KafkaConsumerConfig {
+
+    // 1. Define el conversor de JSON
+    @Bean
+    public RecordMessageConverter jsonMessageConverter() {
+        return new JsonMessageConverter();
+    }
+
+    // 2. Definición del Container Factory
+    // Usamos tipos String para evitar la ambigüedad en el compilador
+    @Bean
+    public ConcurrentKafkaListenerContainerFactory<String, String> kafkaListenerContainerFactory(
+            ConsumerFactory<String, String> consumerFactory, // ⬅️ Tipado a String
+            RecordMessageConverter jsonMessageConverter) { 
+
+        // Creamos el factory con los tipos de clave/valor (String)
+        ConcurrentKafkaListenerContainerFactory<String, String> factory =
+                new ConcurrentKafkaListenerContainerFactory<>();
+        
+        factory.setConsumerFactory(consumerFactory);
+        
+        // El método setMessageConverter DEBE estar disponible aquí.
+        // Si no compila, verifica que estás importando ConcurrentKafkaListenerContainerFactory 
+        // de 'org.springframework.kafka.config' y que tu ConsumerFactory también use String.
+        factory.setMessageConverter(jsonMessageConverter); 
+        
+        return factory;
+    }
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="com.jao.common.KafkaConfigProperties"/>
+    <fullyQualifiedTypeName name="com.jao.events.ReservaCreatedEvent"/>
+    <fullyQualifiedTypeName name="com.jao.utils.enums.AsientosEstado"/>
+    <fullyQualifiedTypeName name="com.jao.events.BusAsientoReservadoEvent"/>
+    <fullyQualifiedTypeName name="com.jao.events.ReservaCreadaEvent"/>
+    <fullyQualifiedTypeName name="com.jao.service.BusAsientoService"/>
+    <fullyQualifiedTypeName name="com.jao.enums.EstadoReserva"/>
+</qualifiedTypeNameHistroy>

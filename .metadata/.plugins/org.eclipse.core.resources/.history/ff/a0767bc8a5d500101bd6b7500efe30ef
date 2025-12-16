@@ -1,0 +1,19 @@
+package com.jao.config;
+
+import org.apache.kafka.clients.admin.NewTopic;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.kafka.support.serializer.JsonSerializer;
+import static com.jao.common.KafkaConfigProperties.BUS_ASIENTO_EVENTS_TOPIC;
+
+@Configuration
+public class KafkaConfig {
+
+
+    @Bean
+    public NewTopic createTransactionTopic() {
+        return new NewTopic(BUS_ASIENTO_EVENTS_TOPIC, 3, (short) 1);
+    }
+
+
+}

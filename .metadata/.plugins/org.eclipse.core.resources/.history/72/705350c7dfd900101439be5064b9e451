@@ -1,0 +1,53 @@
+spring:
+  application:
+    name: Reserva-MS
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3307/jaoReserva?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: myapp
+    password: myapp123
+    #driver-class-name: com.mysql.cj.jdbc.Driver # Agregué esta línea, la tuya está comentada
+
+  # TODO: ¡Asegúrate de que 'jpa' esté indentado correctamente BAJO 'spring'!
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+# LOGGING 
+logging:
+  level:
+    # Solo muestra errores y advertencias de Kafka (cliente y Streams)
+    org.apache.kafka: WARN
+    org.apache.kafka.clients: WARN
+    org.apache.kafka.streams: WARN
+    # Reduce el logging de Netty
+    io.netty: WARN
+    # Reduce el logging de Zookeeper
+    org.apache.zookeeper: WARN
+    # Mantiene tu código de aplicación en INFO o DEBUG
+    com.jao: INFO			
+
+  # TODO: ¡Asegúrate de que 'kafka' esté indentado correctamente BAJO 'spring'!
+  kafka:
+    bootstrap-servers: localhost:9092
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+    
+    consumer:
+      group-id: sky-reserva-group
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.springframework.kafka.support.serializer.JsonDeserializer
+      properties:
+        auto-offset-reset: latest
+        #spring.json.trusted.packages: "com.jao.events"
+        #spring.json.value.default.type: "com.jao.events.BusAsientoReservadoEvent"
+
+      #properties:
+      #  spring.json.trusted.packages: "*"

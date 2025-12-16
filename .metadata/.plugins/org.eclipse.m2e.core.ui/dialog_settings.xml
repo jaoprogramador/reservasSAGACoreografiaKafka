@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\user\Documents\Juan PC guillermo SpringAngularAWS\WORKSPACES\workspaceSAGASki\Pago-MS"/>
+			<item value="C:\Users\user\Documents\Juan PC guillermo SpringAngularAWS\WORKSPACES\workspaceSAGASki\BusAsiento-MS"/>
+			<item value="C:\Users\user\Documents\Juan PC guillermo SpringAngularAWS\WORKSPACES\workspaceSAGASki\Reserva-MS"/>
+			<item value="C:\Users\user\Documents\Juan PC guillermo SpringAngularAWS\WORKSPACES\workspaceSAGASki\Sky-reservas-commons"/>
+			<item value="C:\Users\user\Documents\Juan PC guillermo SpringAngularAWS\WORKSPACES\workspaceSAGASki\"/>
+			<item value="C:\Users\user\Documents\Juan PC guillermo SpringAngularAWS\WORKSPACES\workspaceLoginAuthMS21\users-api"/>
+			<item value="C:\Users\user\Documents\Juan PC guillermo SpringAngularAWS\WORKSPACES\workspaceSAGASki\Seguro-MS"/>
+			<item value="C:\Users\user\Documents\Juan PC guillermo SpringAngularAWS\WORKSPACES\workspaceSAGASki\AlquilerEquipo-MS"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+</section>
